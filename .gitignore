@@ -1,0 +1,16 @@
+# Secrets — never commit
+.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# uv
+# (uv.lock SHOULD be committed; only ignore caches)
+
+# IDE
+.idea/
+.vscode/
+/.claude/
